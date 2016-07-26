@@ -14,10 +14,9 @@
  * [Debugging EF Tools](https://github.com/aspnet/EntityFramework6/wiki/Debugging-Tools)
 
 ## Contributing
- * [Contribution process]()
+ * [Contributing](https://github.com/aspnet/EntityFramework6/wiki/Contributing)
  * [Coding guidelines]()
 
 ##Other stuff
- * [Issue tracking]()
- * [Known issues]()
- * [FAQ]()
+ * [Known issues](https://github.com/aspnet/EntityFramework6/wiki/Known-Issues)
+ * [FAQ](https://github.com/aspnet/EntityFramework6/wiki/FAQ)
