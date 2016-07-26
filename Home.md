@@ -11,7 +11,7 @@
  * [Nightly builds](https://github.com/aspnet/EntityFramework6/wiki/Nightly-Builds)
  * [Building the Runtime](https://github.com/aspnet/EntityFramework6/wiki/Building-the-Runtime)
  * [Building the Tools](https://github.com/aspnet/EntityFramework6/wiki/Building-the-Tools)
- * [Debugging EF Tools]()
+ * [Debugging EF Tools](https://github.com/aspnet/EntityFramework6/wiki/Debugging-Tools)
 
 ## Contributing
  * [Contribution process]()
