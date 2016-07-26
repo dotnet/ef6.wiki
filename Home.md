@@ -4,8 +4,6 @@
 
 ## Planning & design
  * [Roadmap]()
- * [Feature specifications]()
- * [Design meeting notes]()
 
 ## Working with the code base
  * [Nightly builds](https://github.com/aspnet/EntityFramework6/wiki/Nightly-Builds)
@@ -15,7 +13,8 @@
 
 ## Contributing
  * [Contributing](https://github.com/aspnet/EntityFramework6/wiki/Contributing)
- * [Coding guidelines]()
+ * [Project guidelines](https://github.com/aspnet/EntityFramework6/wiki/Project-Guidelines)
+ * [Coding guidelines](https://github.com/aspnet/EntityFramework6/wiki/Coding-Guidelines)
 
 ##Other stuff
  * [Known issues](https://github.com/aspnet/EntityFramework6/wiki/Known-Issues)
