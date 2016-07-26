@@ -12,7 +12,7 @@ The first order of business is to make sure you can build the code on your machi
  
    **Note:** _The EF Runtime and EF Tooling share the same repo. If you've already cloned the repo to work with the tooling you can use your existing clone to work with the runtime also._
    
-5. In order to run unit tests against the delay-signed binaries, you need to run SkipStrongNames**. Obtain this and other [NuGet packages](https://github.com/aspnet/EntityFramework6/wiki/NuGet-Package-Restore) from the OuterCurve Foundation NuGet public feed* by running the following command from a command prompt. This requires administrative privileges.
+5. In order to run unit tests against the delay-signed binaries, you need to run SkipStrongNames\*\*. Obtain this and other [NuGet packages](https://github.com/aspnet/EntityFramework6/wiki/NuGet-Package-Restore) from the OuterCurve Foundation NuGet public feed\* by running the following command from a command prompt. This requires administrative privileges.
 
    ```
    build /t:RestorePackages
