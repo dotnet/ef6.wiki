@@ -8,7 +8,7 @@
  * [Design meeting notes]()
 
 ## Working with the code base
- * [Nightly builds]()
+ * [Nightly builds](https://github.com/aspnet/EntityFramework6/wiki/Nightly-Builds)
  * [Getting and building EF Runtime]()
  * [Getting and building EF Tools]()
  * [Debugging EF Tools]()
