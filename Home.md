@@ -3,7 +3,7 @@
  * [Team Blog](https://blogs.msdn.microsoft.com/dotnet/tag/entity-framework/)
 
 ## Planning & design
- * [Roadmap]()
+ * [Roadmap](https://github.com/aspnet/EntityFramework6/wiki/Roadmap)
 
 ## Working with the code base
  * [Nightly builds](https://github.com/aspnet/EntityFramework6/wiki/Nightly-Builds)
