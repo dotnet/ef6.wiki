@@ -9,8 +9,8 @@
 
 ## Working with the code base
  * [Nightly builds](https://github.com/aspnet/EntityFramework6/wiki/Nightly-Builds)
- * [Getting and building EF Runtime]()
- * [Getting and building EF Tools]()
+ * [Building the Runtime](https://github.com/aspnet/EntityFramework6/wiki/Building-the-Runtime)
+ * [Building the Tools](https://github.com/aspnet/EntityFramework6/wiki/Building-the-Tools)
  * [Debugging EF Tools]()
 
 ## Contributing
