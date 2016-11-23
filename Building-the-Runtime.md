@@ -2,9 +2,9 @@ The first order of business is to make sure you can build the code on your machi
 
 1. The easiest way to work with the code base is to install  Visual Studio. You can also work with any other IDE provided you have .NET Framework 4.5 and MSBuild on your machine.
 2. You will need  [SQL Server Compact 3.5](http://www.microsoft.com/en-us/download/details.aspx?id=5783) installed.
-3. To run the unit tests, you will need  [SQL Server 2012 Express](http://www.microsoft.com/en-us/download/details.aspx?id=43351) installed with  [SQL Server and Windows Authentication mode enabled](http://msdn.microsoft.com/en-us/library/ms188670(v=sql.110).aspx). 
+3. To run the unit tests, you will need  [SQL Server 2012 Express](http://www.microsoft.com/en-us/download/details.aspx?id=43351) installed (you want the `SQLEXPR_x64_ENU.exe` download) with  [SQL Server and Windows Authentication mode enabled](http://msdn.microsoft.com/en-us/library/ms188670(v=sql.110).aspx). 
 
-  _The Windows username that you use for development must have the “sysadmin” role. The easiest way to ensure this is to install SQL Express while logged in as this user as opposed to having someone else install SQL Express on the machine._
+  _The Windows username that you use for development must have the `sysadmin` role. The easiest way to ensure this is to install SQL Express while logged in as this user as opposed to having someone else install SQL Express on the machine._
 
 4. Using your preferred git client clone our git repo located at https://git01.codeplex.com/entityframework.
 
