@@ -28,6 +28,11 @@ The first order of business is to make sure you can build the code on your machi
    ```
    build
    ```
+
+   If you receive an error stating `error MSB3091: Task failed because "AxImp.exe" was not found, or the correct Microsoft Windows SDK is not installed.`
+      * Install the [Windows 8 SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-8-sdk)
+      * Add a `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Microsoft SDKs\Windows\v8.0A\WinSDK-NetFx40Tools-x86` registry key
+      * Under the new key, add an `InstallationFolder` string value set to `C:\Program Files (x86)\Microsoft SDKs\Windows\v8.0A\bin\NETFX 4.0 Tools`
   
 7. Building the code will produce a .nupkg file for the EntityFramework NuGet package in bin\Release\. You can [create a  local NuGet feed](http://docs.nuget.org/docs/creating-packages/hosting-your-own-nuget-feeds) to use this NuGet package in your projects. 
 
