@@ -4,7 +4,7 @@ The first order of business is to make sure you can build the code on your machi
  * [Visual Studio 2013](http://www.microsoft.com/visualstudio/downloads) 
  * [VS 2013 SDK](http://www.microsoft.com/en-us/download/details.aspx?id=40758)
  * [Modeling SDK for VS 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40754) 
- * [WiX Toolset v3.7](http://wix.codeplex.com/releases/view/99514) 
+ * [WiX Toolset v3.10](http://wix.codeplex.com/releases/view/619491) 
  * [SQL Server Compact 3.5](http://www.microsoft.com/en-us/download/details.aspx?id=5783) 
 
 2. Using your preferred [git](http://git-scm.com/) client clone our git repo located at https://git01.codeplex.com/entityframework.
