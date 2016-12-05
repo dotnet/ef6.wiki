@@ -6,9 +6,9 @@ The first order of business is to make sure you can build the code on your machi
 
   _The Windows username that you use for development must have the `sysadmin` role. The easiest way to ensure this is to install SQL Express while logged in as this user as opposed to having someone else install SQL Express on the machine._
 
-4. Using your preferred git client clone our git repo located at https://git01.codeplex.com/entityframework.
+4. Using your preferred git client clone our git repo located at https://github.com/aspnet/EntityFramework6.git.
 
-   `git clone https://git01.codeplex.com/entityframework`
+   `git clone https://github.com/aspnet/EntityFramework6.git`
  
    **Note:** _The EF Runtime and EF Tooling share the same repo. If you've already cloned the repo to work with the tooling you can use your existing clone to work with the runtime also._
    
