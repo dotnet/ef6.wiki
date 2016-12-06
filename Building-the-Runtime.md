@@ -6,7 +6,7 @@ The first order of business is to make sure you can build the code on your machi
 
   _The Windows username that you use for development must have the `sysadmin` role. The easiest way to ensure this is to install SQL Express while logged in as this user as opposed to having someone else install SQL Express on the machine._
 
-4. To run the unit tests, you need to install [SQL Server CLR Types(https://www.microsoft.com/en-us/download/confirmation.aspx?id=35580). On a 64-bit machine, you need to run both the `ENU\x64\SQLSysClrTypes.msi` and `ENU\x86\SQLSysClrTypes.msi` installers.
+4. To run the unit tests, you need to install [SQL Server CLR Types](https://www.microsoft.com/en-us/download/confirmation.aspx?id=35580). On a 64-bit machine, you need to run both the `ENU\x64\SQLSysClrTypes.msi` and `ENU\x86\SQLSysClrTypes.msi` installers.
 
 4. Using your preferred git client clone our git repo located at https://github.com/aspnet/EntityFramework6.git.
 
