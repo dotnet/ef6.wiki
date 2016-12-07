@@ -7,7 +7,7 @@ The first order of business is to make sure you can build the code on your machi
  * [WiX Toolset v3.10](http://wix.codeplex.com/releases/view/619491) 
  * [SQL Server Compact 3.5](http://www.microsoft.com/en-us/download/details.aspx?id=5783) 
 
-2. Using your preferred [git](http://git-scm.com/) client clone our git repo located at https://git01.codeplex.com/entityframework.
+2. Using your preferred [git](http://git-scm.com/) client clone our git repo located at https://github.com/aspnet/EntityFramework6.git.
 
    ```
    git clone https://github.com/aspnet/EntityFramework6.git
