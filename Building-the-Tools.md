@@ -10,7 +10,7 @@ The first order of business is to make sure you can build the code on your machi
 2. Using your preferred [git](http://git-scm.com/) client clone our git repo located at https://git01.codeplex.com/entityframework.
 
    ```
-   git clone https://git01.codeplex.com/entityframework
+   git clone https://github.com/aspnet/EntityFramework6.git
    ```
 
    **Note:** _The EF Runtime and EF Tooling share the same repo. If you've already cloned the repo to work with the runtime you can use your existing clone to work with the tooling also._
