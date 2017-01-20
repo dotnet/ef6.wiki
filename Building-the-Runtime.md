@@ -25,14 +25,16 @@ The first order of business is to make sure you can build the code on your machi
    
 6. If you installed Visual Studio, you can now open the EntityFramework.sln file in the root of the source code and build using Visual Studio. 
 
-   Alternatively, there is a Build.cmd file that will build the code base and run the tests from the command line. Build should be run from the Developer Command Prompt for VS2013 (or VS2012)
+   Alternatively, there is a Build.cmd file that will build the code base and run the tests from the command line. 
+
+   **Note: Build must be run from the Developer Command Prompt for VS2015 (or VS2012 or VS2013):**
 
    ```
    build
    ```
 
    If you receive an error stating `error MSB3091: Task failed because "AxImp.exe" was not found, or the correct Microsoft Windows SDK is not installed.`
-      * Install the [Windows 8 SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-8-sdk)
+      * Install the [Windows 8 SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-8-sdk). (Note: it is the Windows 8 SDK even if you are running Windows 10, but on Windows 10 you need to deselect the "Application Verifier for Windows" and "Windows App Certification Kit" features of the SDK to get this to install successfully.)
       * Add a `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Microsoft SDKs\Windows\v8.0A\WinSDK-NetFx40Tools-x86` registry key
       * Under the new key, add an `InstallationFolder` string value set to `C:\Program Files (x86)\Microsoft SDKs\Windows\v8.0A\bin\NETFX 4.0 Tools`
   
