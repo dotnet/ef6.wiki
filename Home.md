@@ -1,5 +1,5 @@
 ## Documentation
- * [MSDN Site](http://msdn.com/data/ef)
+ * [Microsoft Docs Site](http://docs.microsoft.com/ef/ef6)
  * [Team Blog](https://blogs.msdn.microsoft.com/dotnet/tag/entity-framework/)
 
 ## Planning & design
