@@ -16,7 +16,7 @@ The release will be focused on high priority bug fixes and processing pull reque
 
 This release is still being planned. 
 
-You can view a list of [issues being considered for this release](https://github.com/aspnet/EntityFramework6/issues?utf8=%E2%9C%93&q=is%3Aissue%20milestone%3A6.3.0%20) in our issue tracking system.
+You can view a list of [issues being considered for this release](https://github.com/aspnet/EntityFramework6/issues?q=is%3Aissue+milestone%3A6.3.0+sort%3Areactions-%2B1-desc) in our issue tracking system.
 
 ## EF Power Tools
 
