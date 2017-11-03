@@ -10,7 +10,7 @@ You can view a list of [work items addressed in this release](https://github.com
 
 ETA for this release is still being discussed.
 
-The release will be focused on high priority bug fixes and processing pull requests contributed by community members. You can view a list of [work items being addressed in this release (some still being worked on)](https://github.com/aspnet/EntityFramework6/issues?utf8=%E2%9C%93&q=is%3Aissue%20milestone%3A6.2.0%20label%3Aarea-tools%20) in our issue tracking system.
+The release will be focused on high priority bug fixes and processing pull requests contributed by community members. You can view a list of [work items being addressed in this release (some still being worked on)](https://github.com/aspnet/EntityFramework6/issues?utf8=%E2%9C%93&q=is%3Aissue%20milestone%3Atools-6.2.0%20label%3Aarea-tools%20) in our issue tracking system.
 
 ## EF 6.3
 
