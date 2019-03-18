@@ -16,6 +16,6 @@
  * [Project guidelines](https://github.com/aspnet/EntityFramework6/wiki/Project-Guidelines)
  * [Coding guidelines](https://github.com/aspnet/EntityFramework6/wiki/Coding-Guidelines)
 
-##Other stuff
+## Other stuff
  * [Known issues](https://github.com/aspnet/EntityFramework6/wiki/Known-Issues)
  * [FAQ](https://github.com/aspnet/EntityFramework6/wiki/FAQ)
